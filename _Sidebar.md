@@ -1,14 +1,5 @@
-# feature
-* 환영인사/공지사항 메시지
-* 채팅방 생성/삭제/참여
-* 유저간 채팅하기
+## Study
+* [reference](https://github.com/rmcodestar/spring-websocket-study/wiki/Reference)
 
-## iteration 1
-* [x] 채팅 메시지 보내기
-* [ ] 특정 유저에게 채팅 메시지 보내기
-
-## iteration 2
-* [ ] 채팅방 만들기
-* [ ] 채팅방별로 채팅하기
-
-... continue ...
+## Todo
+* [feature](https://github.com/rmcodestar/spring-websocket-study/wiki/Reference)
