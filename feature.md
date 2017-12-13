@@ -11,4 +11,8 @@
 * [X] 채팅방 만들기
 * [X] 채팅방별로 채팅하기
 
+## iteration 3
+* [ ] RabbitMQ로 broker 연결하기
+* [ ] Redis로 session clustering하기
+
 ... continue ...
