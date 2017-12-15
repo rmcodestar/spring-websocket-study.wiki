@@ -50,7 +50,13 @@ destination:/topic/price.stock.*
 ^@
 ```
 
+#### UNSUBSCRIBE
+```
+UNSUBSCRIBE
+id:sub-1
 
+^@
+```
 
 #### ETC
 
