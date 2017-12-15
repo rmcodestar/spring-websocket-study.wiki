@@ -67,7 +67,7 @@ id:sub-1
 
 #### MESSAGE
 
-MESSAGE format(Server) - broadcast messages to all subscribers
+MESSAGE format(Server)
 
 ```
 MESSAGE
