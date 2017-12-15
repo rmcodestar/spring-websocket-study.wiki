@@ -9,7 +9,7 @@
   * disconnect
 
 
-## frame
+## Frame
 * command
 * Header
 * Body
@@ -20,7 +20,7 @@ header1:value1
 hedaer2:value2
 ```
 
-## command
+## Command
 ### Client frames
 
 #### SEND
