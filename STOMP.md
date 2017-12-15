@@ -9,10 +9,7 @@
   * disconnect
 
 
-
-
-## command
-
+## frame
 * command
 * Header
 * Body
@@ -21,17 +18,12 @@
 COMMAND
 header1:value1
 hedaer2:value2
-
-Body^@
 ```
 
+## command
+### Client frames
 
-
-
-
-## Client frames
-
-### SEND
+#### SEND
 
 ```
 SEND
@@ -46,7 +38,7 @@ content-length:44
 
 
 
-### SUBSCRIBE
+#### SUBSCRIBE
 
 SUBSCRIBE format(client)
 
@@ -60,7 +52,7 @@ destination:/topic/price.stock.*
 
 
 
-### ETC
+#### ETC
 
 * UNSUBSCRIBE
 * ACK / NACK
