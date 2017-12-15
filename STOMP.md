@@ -59,17 +59,13 @@ id:sub-1
 ```
 
 #### ETC
-
-* UNSUBSCRIBE
 * ACK / NACK
 
 
 
+### Server frames
 
-
-## Server frames
-
-### MESSAGE
+#### MESSAGE
 
 MESSAGE format(Server) - broadcast messages to all subscribers
 
@@ -84,7 +80,7 @@ destination:/topic/price.stock.MMM
 
 
 
-### ETC
+#### ETC
 
 * RECEIPT
 * ERROR
